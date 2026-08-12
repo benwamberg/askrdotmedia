@@ -1,0 +1,7 @@
+{
+  "name": "askr-media",
+  "compatibility_date": "2026-08-12",
+  "assets": {
+    "directory": "."
+  }
+}

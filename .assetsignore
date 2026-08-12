@@ -1,0 +1,11 @@
+.git
+.git/**
+.github
+.wrangler
+.wrangler/**
+.claude
+.claude/**
+.gitignore
+.assetsignore
+wrangler.jsonc
+*.md
