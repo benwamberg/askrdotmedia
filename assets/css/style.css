@@ -1639,6 +1639,7 @@ body.menu-open { overflow: hidden; }
 }
 .footer-col a:hover { color: var(--accent); }
 .footer-coaching {
+  margin-top: 1.5rem;
   padding: 1.25rem;
   border-radius: var(--radius);
   background: var(--ivory);
